@@ -218,7 +218,7 @@ async function generateSmartTopic(
     .map((p) => `- "${p.title}" (${p.category}, ${p.slug})`).join("\n");
 
   const response = await anthropic.messages.create({
-    model: CONFIG.contentModel,
+    model: CONFIG.contentModel, thinking: CONFIG.contentThinking,
     max_tokens: 1024,
     messages: [
       {
@@ -447,7 +447,7 @@ Section types available:
 Important: Do NOT use markdown formatting (no **, no ##). Just plain text in sections. The rendering handles formatting.`;
 
   const response = await anthropic.messages.create({
-    model: CONFIG.contentModel,
+    model: CONFIG.contentModel, thinking: CONFIG.contentThinking,
     max_tokens: 4096,
     messages: [{ role: "user", content: prompt }],
   });
@@ -490,7 +490,7 @@ Important: Do NOT use markdown formatting (no **, no ##). Just plain text in sec
     console.log("Retrying content generation with simplified prompt...");
     try {
       const retryResponse = await anthropic.messages.create({
-        model: CONFIG.contentModel,
+        model: CONFIG.contentModel, thinking: CONFIG.contentThinking,
         max_tokens: 4096,
         messages: [
           { role: "user", content: prompt },
@@ -605,7 +605,7 @@ Return ONLY a JSON object with this structure. No explanation, no code fences:
 }`;
 
   const response = await anthropic.messages.create({
-    model: CONFIG.contentModel,
+    model: CONFIG.contentModel, thinking: CONFIG.contentThinking,
     max_tokens: 4096,
     messages: [{ role: "user", content: prompt }],
   });
