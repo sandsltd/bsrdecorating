@@ -12,11 +12,11 @@ export interface BlogPost {
 export const blogPosts: BlogPost[] = [
   {
     id: 46,
-    title: 'Decorator Exeter Reviews: What to Look for Before Choosing a Painter',
-    excerpt: 'Learn how to evaluate decorator reviews in Exeter and what really matters when choosing a painter for your Devon home or business.',
+    title: 'Decorator Exeter Reviews: How to Read Them and What to Check Before You Hire',
+    excerpt: 'Searching for decorator Exeter reviews? Learn how to read feedback properly, spot the signs of a reliable painter and ask the right questions before you hire.',
     category: 'Expert Advice',
     date: '2026-06-22',
-    readTime: '9 min read',
+    readTime: '7 min read',
     image: '/images/blog/33-painting-fence-brush.webp',
     slug: 'decorator-exeter-reviews-what-to-look-for',
   },

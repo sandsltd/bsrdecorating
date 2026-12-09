@@ -22,51 +22,24 @@ export const blogContent: Record<string, BlogContentData> = {
     sections: [
       {
         type: 'paragraph',
-        content: 'When you\'re looking for a decorator in Exeter, reviews can feel overwhelming. Some businesses have hundreds of five-star reviews, others have detailed testimonials, and a few have barely any online presence at all. How do you know which reviews to trust? More importantly, what should you actually be looking for beyond the star rating?',
+        content: 'You have typed \'decorator Exeter reviews\' into Google and found a wall of star ratings, glowing testimonials and the occasional grumble. It is a sensible place to start, but reviews only tell part of the story. A handful of five-star ratings does not guarantee a tidy site, a clear schedule or a finish that still looks good in a few years.',
       },
       {
         type: 'paragraph',
-        content: 'Whether you\'re planning to <a href="/areas/exeter/interior-painting">refresh your interior</a> in St Leonard\'s, <a href="/areas/exeter/exterior-painting">repaint your exterior</a> in Pennsylvania, or tackle a <a href="/areas/exeter/heritage-property-painting">heritage property in Topsham</a>, choosing the right decorator matters. The difference between a smooth, professional experience and a stressful one often comes down to doing your homework before you book.',
-      },
-      {
-        type: 'paragraph',
-        content: 'Here\'s what you need to know about evaluating decorator reviews in Exeter, and the questions you should be asking before making your decision.',
+        content: 'Whether you are repainting a Victorian terrace in St Leonard\'s, refreshing a family home in Heavitree or planning work on a riverside property in Topsham, this guide shows you how to read reviews with a critical eye and what else to check before you choose a painter.',
       },
       {
         type: 'heading',
-        content: 'Why Reviews Matter (But Aren\'t Everything)',
+        content: 'Why Reviews Matter (and Where They Fall Short)',
         level: 2,
       },
       {
         type: 'paragraph',
-        content: 'Online reviews give you a window into how a decorator works, how they communicate, and whether they deliver what they promise. They\'re particularly valuable for local trades like painting and decorating, where word-of-mouth has always been the gold standard.',
+        content: 'Reviews are one of the best signs of how a decorator treats customers. They show whether a business turns up when it says it will, communicates clearly and leaves a property as it found it. But they are a starting point, not a verdict.',
       },
       {
         type: 'paragraph',
-        content: 'But reviews aren\'t the full picture. A decorator with fewer reviews but deep local knowledge, specialist skills, or the right expertise for your specific project might be a better fit than someone with hundreds of generic five-star ratings. The key is knowing what to look for, and what matters for your particular situation.',
-      },
-      {
-        type: 'heading',
-        content: 'Where to Find Decorator Reviews in Exeter',
-        level: 2,
-      },
-      {
-        type: 'paragraph',
-        content: 'Start with the main platforms where most tradespeople gather reviews:',
-      },
-      {
-        type: 'list',
-        content: [
-          '<strong>Google Reviews:</strong> The most visible and widely used. These appear directly in search results and Google Maps, and they\'re hard to fake or manipulate.',
-          '<strong>Checkatrade:</strong> Popular with homeowners looking for vetted tradespeople. Reviews are verified and often include project photos.',
-          '<strong>Trustpilot:</strong> Some decorators use this for broader business reviews, though it\'s less common for local trades.',
-          '<strong>Facebook:</strong> Look at both reviews and recommendations on the decorator\'s business page. Local community groups in Exeter and Topsham can also be goldmines for honest feedback.',
-          '<strong>Company websites:</strong> Many decorators feature testimonials and case studies directly on their site. While these are curated, they can still offer insight into the types of projects they handle.',
-        ],
-      },
-      {
-        type: 'paragraph',
-        content: 'Don\'t rely on just one platform. Cross-reference reviews across multiple sites to get a balanced view. If a decorator has glowing Google reviews but nothing anywhere else, dig a little deeper.',
+        content: 'A review is one person\'s experience of one job. A decorator who is brilliant on modern interiors may have little experience with lime-based finishes on an older wall. The best approach is to combine what reviews tell you with direct questions and a look at real examples of the work.',
       },
       {
         type: 'heading',
@@ -74,69 +47,19 @@ export const blogContent: Record<string, BlogContentData> = {
         level: 2,
       },
       {
-        type: 'heading',
-        content: '1. Specific Details Over Generic Praise',
-        level: 3,
-      },
-      {
         type: 'paragraph',
-        content: 'A five-star review that says "Great job, very happy!" tells you almost nothing. What you want are reviews with detail: what was the project, how did the decorator handle challenges, what was the communication like, did they finish on time?',
+        content: 'Rather than counting stars, read the detail. These are the things worth looking out for:',
       },
       {
-        type: 'paragraph',
-        content: 'Look for reviews that mention specific skills relevant to your project. If you\'re in Topsham and need work on a listed building, search for reviews that reference heritage properties, breathable paints, or conservation area expertise. If you\'re a [landlord needing a quick turnaround](/blog/landlord-painting-exeter-fast-turnaround-rental-refresh) between tenancies, look for feedback about efficiency and reliability.',
-      },
-      {
-        type: 'heading',
-        content: '2. Local Knowledge and Area Coverage',
-        level: 3,
-      },
-      {
-        type: 'paragraph',
-        content: 'Does the decorator understand Exeter? Do their reviews mention local areas like Heavitree, Pennsylvania, St David\'s, or Topsham? A decorator who knows the area will understand the challenges of coastal weather, damp in period properties, and the quirks of Victorian terraces versus modern developments in places like Cranbrook.',
-      },
-      {
-        type: 'paragraph',
-        content: 'Reviews from customers in your specific area are particularly valuable. If you\'re in <a href="/areas/topsham">Topsham</a>, feedback from other Topsham customers tells you the decorator is familiar with the local building stock and won\'t be surprised by riverside damp or listed building regulations.',
-      },
-      {
-        type: 'heading',
-        content: '3. How They Handle Problems',
-        level: 3,
-      },
-      {
-        type: 'paragraph',
-        content: 'No project goes perfectly every time. What matters is how a decorator responds when something unexpected happens. Look for reviews that mention how the decorator dealt with challenges: discovering hidden damp, adjusting timelines when weather disrupted exterior work, or problem-solving when a colour didn\'t look right.',
-      },
-      {
-        type: 'paragraph',
-        content: 'Also check how (or if) the decorator responds to negative or critical reviews. A professional, constructive response to a complaint tells you more about their character than a wall of perfect scores.',
-      },
-      {
-        type: 'heading',
-        content: '4. Project Types Similar to Yours',
-        level: 3,
-      },
-      {
-        type: 'paragraph',
-        content: 'If you\'re planning <a href="/areas/exeter/kitchen-spraying">kitchen cabinet spraying</a>, look for reviews from customers who\'ve had the same service. If you need <a href="/commercial">commercial decorating</a> for your Exeter business, don\'t just rely on domestic testimonials.',
-      },
-      {
-        type: 'paragraph',
-        content: 'Different projects require different skills. A decorator who\'s brilliant at large exterior repaints might not have the experience for [intricate interior work on a Grade II listed Georgian townhouse](/blog/painting-listed-buildings-exeter-breathable-paint-consent-mistakes). Match the reviews to your project type.',
-      },
-      {
-        type: 'heading',
-        content: '5. Communication and Professionalism',
-        level: 3,
-      },
-      {
-        type: 'paragraph',
-        content: 'Painting and decorating is an intrusive job. Someone will be in your home or business for days or weeks. Reviews that mention punctuality, cleanliness, respectfulness, and clear communication are worth their weight in gold.',
-      },
-      {
-        type: 'paragraph',
-        content: 'Did the decorator turn up on time? Did they protect furniture and flooring properly? Did they clean up at the end of each day? Did they keep the customer informed about progress? These aren\'t glamorous details, but they make the difference between a smooth project and a stressful one.',
+        type: 'list',
+        content: [
+          'Specifics over superlatives: \'Brilliant job\' tells you little. \'Prepared the walls carefully, protected the floors and finished on the day promised\' tells you a lot.',
+          'Mentions of preparation: Good decorating is mostly preparation. Reviews that praise filling, sanding, caulking and masking suggest a decorator who cares about the finish.',
+          'Comments on communication: Look for remarks about clear updates, answered messages and no surprises.',
+          'Tidiness and respect for the home: Dust sheets, clean working areas and a clear-up at the end say a lot about professionalism.',
+          'How problems were handled: Every trade runs into the occasional snag. A review describing how a decorator dealt with an unexpected issue is often more telling than a perfect run.',
+          'Similar properties to yours: A review from someone with a period terrace or a listed home is more relevant to you than one about a new-build flat.',
+        ],
       },
       {
         type: 'heading',
@@ -145,113 +68,149 @@ export const blogContent: Record<string, BlogContentData> = {
       },
       {
         type: 'paragraph',
-        content: 'Not all warning signs are obvious. Here\'s what should make you pause:',
+        content: 'Not every review is as it seems. Be cautious if you notice any of the following:',
       },
       {
         type: 'list',
         content: [
-          '<strong>No reviews at all:</strong> Even a newer business should have some online presence. No reviews anywhere might mean they\'re very new, working entirely on word-of-mouth, or not confident enough to invite feedback.',
-          '<strong>Identical wording across reviews:</strong> Generic, overly similar reviews posted close together can be a sign they\'re not genuine.',
-          '<strong>Only recent reviews after a long gap:</strong> A sudden surge of five-star reviews after months of silence can indicate a charm offensive following complaints.',
-          '<strong>Defensive or aggressive responses to criticism:</strong> Everyone gets an occasional bad review, but how they respond matters. Blaming the customer or getting hostile is a red flag.',
-          '<strong>Vague about specifics:</strong> If reviews never mention actual work, project types, or areas, they might not be from real customers.',
-          '<strong>No portfolio or case studies:</strong> Reviews are great, but most established decorators also showcase their work. If there\'s nothing visual to back up the praise, ask why.',
+          'Lots of near-identical reviews posted close together, or reviews that read like marketing copy.',
+          'Only vague praise with no detail about the work, the property or the process.',
+          'Reviews that never mention the decorator by name or the type of job.',
+          'Repeated complaints about the same issue, such as missed start dates, poor communication or unfinished snagging.',
+          'No reviews or examples of work at all, with nothing to verify the business is who it says it is.',
         ],
       },
       {
+        type: 'paragraph',
+        content: 'One negative review among many positive ones is normal. What matters is whether there is a pattern, and how the business responded. A polite, constructive reply to criticism is a good sign.',
+      },
+      {
         type: 'heading',
-        content: 'What Reviews Can\'t Tell You',
+        content: 'Look Beyond the Star Rating',
         level: 2,
       },
       {
         type: 'paragraph',
-        content: 'Reviews are helpful, but they can\'t answer everything. They won\'t tell you whether the decorator has availability when you need it, whether they\'re experienced with your specific property type, or whether their approach aligns with your preferences.',
-      },
-      {
-        type: 'paragraph',
-        content: 'That\'s why the next step after reading reviews is always to have a conversation. Ask about their experience with projects like yours. If you\'re in a [conservation area in Exeter](/blog/conservation-area-painting-rules-devon-planning-permission), ask about their knowledge of planning restrictions. If you have a tight deadline for <a href="/areas/exeter/rental-refresh-painting">rental refresh work</a>, ask how they manage scheduling.',
-      },
-      {
-        type: 'paragraph',
-        content: 'A good decorator will answer your questions clearly, offer practical advice, and be upfront about what\'s realistic for your project. If the conversation feels rushed, vague, or evasive, trust your instincts, even if the reviews are spotless.',
+        content: 'Reviews on Google and other platforms are useful, but a reliable decorator should also be easy to verify in other ways. Check the following before you commit.',
       },
       {
         type: 'heading',
-        content: 'Beyond Star Ratings: Other Signs of Quality',
+        content: 'A Portfolio of Real Work',
+        level: 3,
+      },
+      {
+        type: 'paragraph',
+        content: 'Photographs of finished jobs show you the standard of the work in a way no review can. Look for crisp lines at edges and ceilings, even coverage on walls, and clean finishes on woodwork. Our own [portfolio](/portfolio) is there so you can judge the quality for yourself rather than simply taking our word for it.',
+      },
+      {
+        type: 'heading',
+        content: 'Relevant Experience for Your Property',
+        level: 3,
+      },
+      {
+        type: 'paragraph',
+        content: 'Exeter has a wide mix of homes, from Victorian and Edwardian terraces to modern developments, and Topsham has many period and riverside properties. Ask whether a decorator has worked on homes like yours. If you live in a listed building or a conservation area, it is worth asking how they approach paint choices and what checks should be made before work begins. Our guide to [painting listed buildings in Exeter](/blog/painting-listed-buildings-exeter-breathable-paint-consent-mistakes) explains the common pitfalls.',
+      },
+      {
+        type: 'heading',
+        content: 'Insurance and Professional Standing',
+        level: 3,
+      },
+      {
+        type: 'paragraph',
+        content: 'A professional decorator should be happy to answer questions about their insurance and how they work. Ask directly, and expect a straightforward answer rather than hesitation.',
+      },
+      {
+        type: 'heading',
+        content: 'Questions to Ask Before You Hire',
         level: 2,
       },
       {
         type: 'paragraph',
-        content: 'Reviews are just one part of choosing the right decorator. Here are other indicators of professionalism and quality:',
+        content: 'Once you have shortlisted a few decorators from their reviews, a short conversation will tell you more than any star rating. Consider asking:',
       },
       {
         type: 'list',
         content: [
-          '<strong>Clear written quotes:</strong> A detailed, transparent quote shows the decorator has thought through your project and knows what\'s involved.',
-          '<strong>Specialist knowledge:</strong> Does the decorator understand the challenges specific to Exeter and Devon? Coastal weather, period properties, damp-prone Victorian terraces, and heritage regulations all require local expertise.',
-          '<strong>Insurance and guarantees:</strong> Public liability insurance and workmanship guarantees show a professional approach and give you peace of mind.',
-          '<strong>Portfolio of past work:</strong> Real project photos, ideally from properties in Exeter, Topsham, or nearby areas, demonstrate capability and experience.',
-          '<strong>Willingness to provide references:</strong> A confident decorator will happily put you in touch with previous customers.',
+          'Can I see examples of similar jobs, ideally in Exeter or the surrounding area?',
+          'How will you prepare the surfaces before painting?',
+          'Which paints and products do you use, and why are they right for my property?',
+          'How will you protect my floors and furniture?',
+          'Who will actually be doing the work?',
+          'How do you handle unexpected issues, such as damp or damaged plaster?',
+          'What is the plan for timing, and how will you keep me updated?',
+          'Will I receive a clear, written quote that sets out exactly what is included?',
         ],
       },
       {
+        type: 'paragraph',
+        content: 'Pay attention to how the answers are given as well as what they say. A decorator who explains things patiently and honestly, without pressure, is usually one you will enjoy working with.',
+      },
+      {
         type: 'heading',
-        content: 'What to Ask Before You Book',
+        content: 'Why a Written Quote Matters',
         level: 2,
       },
       {
         type: 'paragraph',
-        content: 'Once you\'ve read the reviews and shortlisted a few decorators, here are the questions worth asking:',
+        content: 'A proper written quote is one of the clearest signs of a professional approach. It should describe the rooms or areas to be painted, the preparation involved, the products to be used and the expected timings. A vague verbal estimate leaves room for misunderstandings later.',
+      },
+      {
+        type: 'paragraph',
+        content: 'When comparing quotes, compare what is actually included rather than just the headline. Two quotes can look similar and cover very different amounts of preparation and finishing. If anything is unclear, ask for it to be spelled out in writing.',
+      },
+      {
+        type: 'heading',
+        content: 'Matching the Decorator to the Job',
+        level: 2,
+      },
+      {
+        type: 'paragraph',
+        content: 'Different projects call for different strengths, so it helps to be clear about what you need before you read reviews.',
       },
       {
         type: 'list',
         content: [
-          'Have you worked on similar properties in this area?',
-          'Can you explain your approach to preparing surfaces and protecting furniture?',
-          'What products do you typically use, and can you recommend alternatives for specific needs (e.g. eco-friendly paints, breathable paints for old walls)?',
-          'How do you handle unexpected issues like damp or surface damage?',
-          'What\'s your typical timeline for a project like mine?',
-          'Can you provide a written quote with a breakdown of what\'s included?',
-          'Do you have insurance, and is your work guaranteed?',
+          'Interior refreshes: Look for evidence of careful preparation and clean finishes. See our guide to [interior decorating in Exeter](/blog/interior-decorating-exeter-room-by-room-planning) for room-by-room planning ideas.',
+          'Exterior work: Reviews should reflect an understanding of local weather and long-lasting finishes. Our [exterior painting in Exeter](/areas/exeter/exterior-painting) page explains our approach.',
+          'Kitchen updates: If you are refreshing existing cabinets, look for a decorator with relevant experience. We cover this in [kitchen spraying in Exeter](/blog/kitchen-spraying-exeter-what-homeowners-should-know).',
+          'Period and heritage homes: Choose someone who understands traditional materials and the rules that can apply to older buildings. Take a look at our [heritage property painting](/areas/exeter/heritage-property-painting) page.',
+          'Rental properties and commercial spaces: Reliability and communication matter most. See our [rental refresh painting](/areas/exeter/rental-refresh-painting) and [commercial decorating](/commercial) pages.',
         ],
       },
       {
-        type: 'paragraph',
-        content: 'Their answers will tell you as much as any review. You\'re looking for clarity, confidence, and a genuine interest in getting your project right.',
-      },
-      {
         type: 'heading',
-        content: 'Why We Welcome Questions at BSR Decorating',
+        content: 'A Local Decorator Who Knows the Area',
         level: 2,
       },
       {
         type: 'paragraph',
-        content: 'At <a href="/">BSR Decorating</a>, we know that choosing a decorator is about more than just reading reviews. It\'s about finding someone who understands your property, listens to your needs, and delivers work that lasts.',
+        content: 'There is real value in hiring someone who understands the homes and conditions around you. BSR Decorating is based in Dawlish and works across Exeter, Topsham, Dawlish, Newton Abbot, Torquay, Exmouth and Bovey Tracey. With over 20 years of experience in domestic, commercial and heritage decorating, we are used to the mix of property types you find across this part of Devon.',
       },
       {
         type: 'paragraph',
-        content: 'We\'ve spent over twenty years working across Exeter, Topsham, Dawlish, and surrounding areas. We know the challenges of coastal weather, the quirks of Victorian terraces, and the regulations around heritage properties. We\'re comfortable discussing our approach, our experience, and how we\'d handle your specific project, whether it\'s a full exterior repaint, interior refresh, or specialist work on a listed building.',
+        content: 'We also care about how we work. We are proud of our partnership with Surfers Against Sewage and we favour eco-friendly paints where they suit the job. You can learn more on our [Exeter decorator page](/areas/exeter), or read what past customers have said on our [reviews page](/reviews).',
       },
       {
-        type: 'paragraph',
-        content: 'We also care about doing things properly. That means using breathable paints where they\'re needed, preparing surfaces thoroughly, protecting your home, and cleaning up at the end of each day. The reviews and feedback we\'ve received over the years reflect that approach, but we\'d rather you judged for yourself.',
+        type: 'heading',
+        content: 'A Simple Checklist to Take Away',
+        level: 2,
+      },
+      {
+        type: 'list',
+        content: [
+          'Read reviews for detail, not just star ratings.',
+          'Look for patterns, positive and negative, rather than single comments.',
+          'Check the portfolio for the standard of finish.',
+          'Ask about experience with properties like yours.',
+          'Ask about insurance and how the work will be managed.',
+          'Insist on a clear written quote that spells out what is included.',
+          'Trust your instincts about how you are treated from the first conversation.',
+        ],
       },
       {
         type: 'quoteCTA',
-        content: 'Planning decorating work in Exeter or Topsham? Get in touch for a free, no-obligation consultation and written quote. We\'re happy to discuss your project, answer your questions, and explain how we\'d approach the work. Contact BSR Decorating today.',
-      },
-      {
-        type: 'heading',
-        content: 'Final Thoughts',
-        level: 2,
-      },
-      {
-        type: 'paragraph',
-        content: 'Reviews are a valuable starting point when choosing a decorator in Exeter, but they\'re not the whole story. Look for detail, local knowledge, and evidence of problem-solving. Check how decorators respond to criticism and whether their past projects match your needs.',
-      },
-      {
-        type: 'paragraph',
-        content: 'Then go further. Ask questions, request references, and have a conversation about your specific project. The right decorator will be confident, transparent, and genuinely interested in getting your job done well. If the reviews, the conversation, and your instincts all align, you\'re in good hands.',
+        content: 'Ready to talk through your project? Get in touch with BSR Decorating for a free, no-obligation quote tailored to your Exeter or Topsham home. We will listen to what you need, answer your questions openly and provide a clear written quote.',
       },
     ],
   },
